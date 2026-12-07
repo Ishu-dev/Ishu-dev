@@ -8,6 +8,7 @@ Last internship: Havish M Consulting (Apr-Jun 2026), where I built a prompt buil
 
 | Project | What it does | Stack |
 |---|---|---|
+| [haqdaar](https://github.com/Ishu-dev/haqdaar) | Speak in Hindi and find the welfare schemes you qualify for, as a voice web app and WhatsApp agent. Built for Code for a Billion 2026 | Voice web app, WhatsApp |
 | [audit-trail](https://github.com/Ishu-dev/audit-trail) | Audits Excel financial models and reports an error only when code run in a no-network sandbox proves it, and contains hidden prompt injections. Built for Vultr Agent Rush | Python, FastAPI, Docker |
 | [multi-agent-lab](https://github.com/Ishu-dev/multi-agent-lab) | Three AI agents that research a business question with live Google Search and write a sourced report, behind a private API | Python, CrewAI, FastAPI |
 | [substack-mcp](https://github.com/Ishu-dev/substack-mcp) | MCP server that lets Claude search and read Substack posts, no login needed | Python, MCP |
@@ -25,6 +26,16 @@ Last internship: Havish M Consulting (Apr-Jun 2026), where I built a prompt buil
 | [BAMD_Group_10](https://github.com/Ishu-dev/BAMD_Group_10) | Targeted pricing and advertising model for a business analytics course | Python |
 
 Older work from my B.Tech years (Next.js clones, a sorting visualizer, Hindi speech recognition) is further down the repo list.
+
+## MBA coursework and competitions
+
+[mba-coursework](https://github.com/Ishu-dev/mba-coursework) holds my written work from IIM Calcutta:
+
+- [Pizza Hut and Nordstrom retail decks](https://github.com/Ishu-dev/mba-coursework/tree/main/term5/MK-252_Managing_Retailing)
+- [A digital exhibit for the Social Enterprises course](https://github.com/Ishu-dev/mba-coursework/tree/main/term5/OB-238_Social_Enterprises)
+- [Narrative games from the storytelling course](https://github.com/Ishu-dev/mba-coursework/tree/main/term5/BC-222_Inside_Storytelling)
+- [X-Culture global team work for an Italian food client](https://github.com/Ishu-dev/mba-coursework/tree/main/term5/SM-252_XCulture)
+- [The Ken Case Competition 2026: a goal-keeping agent](https://github.com/Ishu-dev/mba-coursework/tree/main/competitions/the-ken-great-rewiring)
 
 ## Elsewhere
 
