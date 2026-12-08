@@ -20,7 +20,10 @@ Last internship: Havish M Consulting (Apr-Jun 2026), where I built a prompt buil
 | [shop-sim-3d](https://github.com/Ishu-dev/shop-sim-3d) | Supermarket walking simulator with a shopping list and checkout, [playable](https://ishu-dev.github.io/shop-sim-3d/) | Three.js |
 | [misprint](https://github.com/Ishu-dev/misprint) | Two-colour risograph survival game: swap ink, paint trails, overprint violet blasts, pick upgrades between waves, [playable](https://ishu-dev.github.io/misprint/) | TypeScript, Phaser, WebAudio |
 | [chalk-riot](https://github.com/Ishu-dev/chalk-riot) | 3v3 chalk brawler in the rain: draw your own cover, A* bots, a shrinking dry circle and storm-driven music, touch controls for phones, [playable](https://ishu-dev.github.io/chalk-riot/) | TypeScript, Three.js, WebAudio |
-| [website-practice](https://github.com/Ishu-dev/website-practice) | Seven design-practice sites, including a 3D watch product page and a Ben 10 fan site with a 1v1 fight, [live](https://ishu-dev.github.io/website-practice/) | HTML, CSS, Three.js |
+| [ben10-omnitrix-3d](https://github.com/Ishu-dev/ben10-omnitrix-3d) | 3D Ben 10 fan site with six aliens and a 1v1 fight, [live](https://ishu-dev.github.io/ben10-omnitrix-3d/) | HTML, Three.js |
+| [vela-watch-3d](https://github.com/Ishu-dev/vela-watch-3d) | 3D product page for a fictional watch, [live](https://ishu-dev.github.io/vela-watch-3d/) | HTML, Three.js |
+| [easel-espresso-cafe](https://github.com/Ishu-dev/easel-espresso-cafe) | Website for a fictional Kolkata art cafe with a WhatsApp order cart, [live](https://ishu-dev.github.io/easel-espresso-cafe/) | HTML, CSS, GSAP |
+| [meghvan-retreat](https://github.com/Ishu-dev/meghvan-retreat) | Scroll flythrough of a fictional hill retreat, [live](https://ishu-dev.github.io/meghvan-retreat/) | HTML, Three.js |
 | [carousel-builder](https://github.com/Ishu-dev/carousel-builder) | Turns Instagram carousel posts written as JSON into finished 1080x1350 slides | Python, headless Chrome |
 | [joka-meditates](https://github.com/Ishu-dev/joka-meditates) | Website and newsletter archive for the IIM Calcutta meditation club I lead | HTML, CSS |
 | [BAMD_Group_10](https://github.com/Ishu-dev/BAMD_Group_10) | Targeted pricing and advertising model for a business analytics course | Python |
