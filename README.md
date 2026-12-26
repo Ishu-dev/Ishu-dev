@@ -10,6 +10,7 @@ Last internship: Havish M Consulting (Apr-Jun 2026), where I built a prompt buil
 |---|---|---|
 | [haqdaar](https://github.com/Ishu-dev/haqdaar) | Speak in Hindi and find the welfare schemes you qualify for, as a voice web app and WhatsApp agent. Built for Code for a Billion 2026 | Voice web app, WhatsApp |
 | [shuffle-workout](https://github.com/Ishu-dev/shuffle-workout) | Workout app that shuffles your session and draws every move as a live figure, from marker sketch to 3D, [live](https://session-shuffler.vercel.app) | Three.js, Supabase |
+| [five-hooks](https://github.com/Ishu-dev/five-hooks) | Turns one reel and several filmed openings into a finished, captioned version for each, on your own machine, [demo](https://ishu-dev.github.io/five-hooks/) | Python, ffmpeg, whisper.cpp |
 | [audit-trail](https://github.com/Ishu-dev/audit-trail) | Audits Excel financial models and reports an error only when code run in a no-network sandbox proves it, and contains hidden prompt injections. Built for Vultr Agent Rush | Python, FastAPI, Docker |
 | [multi-agent-lab](https://github.com/Ishu-dev/multi-agent-lab) | Three AI agents that research a business question with live Google Search and write a sourced report, behind a private API | Python, CrewAI, FastAPI |
 | [substack-mcp](https://github.com/Ishu-dev/substack-mcp) | MCP server that lets Claude search and read Substack posts, no login needed | Python, MCP |
