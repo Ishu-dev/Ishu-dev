@@ -32,6 +32,7 @@ Last internship: Havish M Consulting (Apr-Jun 2026), where I built a prompt buil
 | [instagram-insights-dashboard](https://github.com/Ishu-dev/instagram-insights-dashboard) | Pulls Instagram Graph API insights into a single offline HTML dashboard | Python, Graph API |
 | [claude-code-mods](https://github.com/Ishu-dev/claude-code-mods) | Thirteen Claude Code mods, including a spoken mock-interview coach with local Whisper transcription | TypeScript |
 | [gem-cli](https://github.com/Ishu-dev/gem-cli) and [grq-cli](https://github.com/Ishu-dev/grq-cli) | Terminal tools for Gemini and Groq with parallel batch runs over folders of files | Python |
+| [last-tram](https://github.com/Ishu-dev/last-tram) | A very late Kolkata tram and up to 20,000 dead passengers who want refunds, written to try out the Blood language, [playable](https://ishu-dev.github.io/last-tram/) | Blood, WebAssembly, WebGL2 |
 | [blob-island](https://github.com/Ishu-dev/blob-island) | Physics-driven isometric action game, [playable in the browser](https://ishu-dev.github.io/blob-island/) | Godot 4 |
 | [vice-cute](https://github.com/Ishu-dev/vice-cute) | Top-down open-world homage to GTA Vice City, [playable](https://ishu-dev.github.io/vice-cute/) | JavaScript, Canvas |
 | [shop-sim-3d](https://github.com/Ishu-dev/shop-sim-3d) | Supermarket walking simulator with a shopping list and checkout, [playable](https://ishu-dev.github.io/shop-sim-3d/) | Three.js |
