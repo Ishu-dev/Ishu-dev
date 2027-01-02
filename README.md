@@ -6,6 +6,8 @@ Last internship: Havish M Consulting (Apr-Jun 2026), where I built a prompt buil
 
 ## Things I've built
 
+Nineteen of these open on [one page](https://ishu-dev.github.io/all-builds/).
+
 | Project | What it does | Stack |
 |---|---|---|
 | [haqdaar](https://github.com/Ishu-dev/haqdaar) | Speak in Hindi and find the welfare schemes you qualify for, as a voice web app and WhatsApp agent. Built for Code for a Billion 2026 | Voice web app, WhatsApp |
