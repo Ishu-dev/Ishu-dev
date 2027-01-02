@@ -6,7 +6,7 @@ Last internship: Havish M Consulting (Apr-Jun 2026), where I built a prompt buil
 
 ## Things I've built
 
-Nineteen of these open on [one page](https://ishu-dev.github.io/all-builds/).
+All 28 builds open on [one page](https://ishu-dev.github.io/all-builds/), each beside the post that gave me the idea.
 
 | Project | What it does | Stack |
 |---|---|---|
